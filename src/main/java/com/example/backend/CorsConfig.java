@@ -8,9 +8,8 @@ public class CorsConfig implements WebMvcConfigurer {
     @Override
     public void addCorsMappings(CorsRegistry registry) {
         registry.addMapping("/**")
-                .allowedOrigins(
-                    "http://openshift-ui-mdshoaib-alam-dev.apps.rm3.7wse.p1.openshiftapps.com"
-                )
+                //.allowedOrigins("http://openshift-ui-mdshoaib-alam-dev.apps.rm3.7wse.p1.openshiftapps.com")
+                .allowedOriginPatterns("*") 
                 .allowedMethods("GET","POST","PUT","DELETE","OPTIONS")
                 .allowedHeaders("*")
                 .allowCredentials(true);
