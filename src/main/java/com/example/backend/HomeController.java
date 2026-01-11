@@ -10,6 +10,6 @@ public class HomeController {
 
     @GetMapping("/api/home")
     public String home() {
-        return "Welcome to the Backend Service! from OpenShift";
+        return "Welcome to the Backend Service! from OpenShift (with helm)";
     }
 }
